@@ -1,0 +1,14 @@
+# Runtime dependencies (direct only, pinned to the versions the test suite runs on).
+# Transitive packages are resolved by pip. Dev tooling lives in requirements-dev.txt.
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pymongo==4.20.3
+google-genai==3.9.0
+httpx==0.29.0
+pypdf==7.3.1
+python-multipart==0.0.34
+charset-normalizer==3.5.3
+PyYAML==6.0.5
+defusedxml==0.7.1
