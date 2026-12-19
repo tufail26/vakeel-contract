@@ -19,8 +19,8 @@ Review Indian and commercial agreements, detect statutory and financial risks, a
 </p>
 
 <p>
-  <a href="https://github.com/sujeetv-125/vakeel-contract/actions/workflows/ci.yml">
-    <img src="https://github.com/sujeetv-125/vakeel-contract/actions/workflows/ci.yml/badge.svg" alt="CI Status" />
+  <a href="https://github.com/tufail26/vakeel-contract/actions/workflows/ci.yml">
+    <img src="https://github.com/tufail26/vakeel-contract/actions/workflows/ci.yml/badge.svg" alt="CI Status" />
   </a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-0.115%2B-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
